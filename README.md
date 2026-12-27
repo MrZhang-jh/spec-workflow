@@ -8,14 +8,22 @@
 
 ## 安装
 
-在 Codex 插件目录选择 **Add plugin marketplace**，填入 `https://xxh.pookgitlab.com/customer-service/spec-workflow.git`，Git ref 填 `main`。添加后从「客服研发 Codex 插件」安装 **Spec Workflow**，再开一个新聊天。也可以用 CLI。
+### 通过 Codex 界面安装
+
+1. 在 Codex 插件目录中选择 **Add plugin marketplace**。
+2. 在仓库地址栏填入 `https://github.com/MrZhang-jh/spec-workflow.git`，在 **Git ref** 中填入 `main`。
+3. 添加后，从「客服研发 Codex 插件」中安装 **Spec Workflow**，然后新建聊天。
+
+### 通过命令行安装
 
 ```bash
-codex plugin marketplace add https://xxh.pookgitlab.com/customer-service/spec-workflow.git --ref main
+codex plugin marketplace add https://github.com/MrZhang-jh/spec-workflow.git --ref main
 codex plugin add spec-workflow@customer-service-codex
 ```
 
-安装和更新使用当前设备的 GitLab 读取凭证。浏览器、数据库和日志接入沿用各项目已有的工具和授权。
+安装完成后，新建聊天即可使用插件。
+
+如果 [GitHub 仓库](https://github.com/MrZhang-jh/spec-workflow) 设为私有，请确保本机 Git 在安装和更新时有仓库读取权限。浏览器、数据库和日志接入沿用各项目已有的工具和授权。
 
 ## 使用
 
