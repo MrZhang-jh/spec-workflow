@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spec-workflow",
+  "version": "0.1.1",
+  "description": "用实施 Spec、代码审查和本地真实自测支持研发交付。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Spec Workflow"
+      }
+    }
+  }
+}

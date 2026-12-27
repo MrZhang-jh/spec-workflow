@@ -1,0 +1,20 @@
+{
+  "name": "customer-service-codex",
+  "interface": {
+    "displayName": "客服研发 Codex 插件"
+  },
+  "plugins": [
+    {
+      "name": "spec-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spec-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
